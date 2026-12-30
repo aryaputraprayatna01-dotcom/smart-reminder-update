@@ -1,7 +1,7 @@
 {
-  "versi": "1.0.1",
+  "versi": "1.0.2",
   "mesin": 1,
-  "catatan": "Impor ke daftar saja tidak lagi membuat reminder. Isian yang kurang digaris merah. Cetak Faktur baru bisa setelah ada Service atau Barang.",
-  "berkas": "SmartReminder-1.0.1.srs",
-  "sha256": "e06469e5422301e94348b4a892ab2a1be82e4bbfb89dc6b61b0c22aecb9ccf82"
+  "catatan": "update ini hanya test.",
+  "berkas": "SmartReminder-1.0.2.srs",
+  "sha256": "c5395e91a0167d39857a751ef7bccea783ef4b9e7b990395bdef9810853aa825"
 }
