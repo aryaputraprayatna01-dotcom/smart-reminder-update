@@ -1,7 +1,7 @@
 {
-  "versi": "1.0.3",
+  "versi": "1.0.4",
   "mesin": 1,
-  "catatan": "Import Data di Bengkel 2.0: Laporan Service sekarang juga masuk Riwayat Servis dan Data Pelanggan.",
-  "berkas": "SmartReminder-1.0.3.srs",
-  "sha256": "b98da31c790cd149a2dbcefa9bc0f936a16a94625111d56d9e9e75655f50099a"
+  "catatan": "Potongan jasa dan barang di Service sekarang rupiah, langsung dikurangi dari harga. Tidak pakai persen lagi.",
+  "berkas": "SmartReminder-1.0.4.srs",
+  "sha256": "2442d118affc0ad038185035566c9c40e09c3d2ea184540aac02d39fb3de2ff4"
 }
