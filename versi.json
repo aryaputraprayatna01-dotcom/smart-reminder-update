@@ -1,7 +1,7 @@
 {
-  "versi": "1.0.4",
+  "versi": "1.0.5",
   "mesin": 1,
-  "catatan": "Potongan jasa dan barang di Service sekarang rupiah, langsung dikurangi dari harga. Tidak pakai persen lagi.",
-  "berkas": "SmartReminder-1.0.4.srs",
-  "sha256": "2442d118affc0ad038185035566c9c40e09c3d2ea184540aac02d39fb3de2ff4"
+  "catatan": "Struk kertas kecil: jasa dan barang dipisah garis, dan kertasnya sepanjang isi struk. Cetak Faktur/Nota di Service langsung mencetak. Riwayat Servis: daftar dan jumlah KPB 1 sampai 4, dengan uangnya per jenis motor. Edit Item service: potongan bisa diketik dalam persen.",
+  "berkas": "SmartReminder-1.0.5.srs",
+  "sha256": "a658c4390bf6a782abfeb7bcee7c3959e7a0cc4485d4a5eedb2644ee29b2ed50"
 }
