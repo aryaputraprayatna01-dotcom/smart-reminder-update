@@ -1,7 +1,7 @@
 {
-  "versi": "1.0.6",
+  "versi": "1.0.7",
   "mesin": 1,
-  "catatan": "Struk kertas kecil: jasa dan barang dipisah garis, dan kertasnya sepanjang isi struk. Cetak Faktur/Nota di Service langsung mencetak. Riwayat Servis: daftar dan jumlah KPB 1 sampai 4, dengan uangnya per jenis motor. Edit Item service: potongan bisa diketik dalam persen.",
-  "berkas": "SmartReminder-1.0.6.srs",
-  "sha256": "21070122ad4b6ee075105fea5ccb7db9651723e8bc5f61b22946c339575635b0"
+  "catatan": "Struk kertas kecil mengikuti struk Bengkel yang asli, kepala dan catatan di tengah; catatan di struk bisa diganti di Page Setup. Cetak Faktur/Nota service langsung pratinjau struk. Kotak yang belum diisi jadi merah muda. Riwayat Servis: uang KPB 1 = jasa dan oli MPX/SPX, KPB 2 sampai 4 = jasa saja, dan struk bisa dilihat di sebelah Detail. Ada pertanyaan sebelum menutup aplikasi.",
+  "berkas": "SmartReminder-1.0.7.srs",
+  "sha256": "78945016b61c9b7eabf6941d3ac6a0bfed19b01ce220ac2dec07f409265cf658"
 }
